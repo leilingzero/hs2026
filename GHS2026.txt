@@ -1,8 +1,10 @@
-﻿直播频道,#genre#
+直播频道,#genre#
 汕头1套,http://115.29.208.41:34567/gd.php?id=st1
 汕头2套,http://115.29.208.41:34567/gd.php?id=st2
 汕头综合频道,http://129.211.14.102:25000/gdst.php?id=st1&token=www.9kds.com
+汕头1,http://mov.mtoo.vip:8333/udp/239.253.43.45:5146
 汕头经济生活,http://129.211.14.102:25000/gdst.php?id=st2&token=www.9kds.com
+汕头2,http://mov.mtoo.vip:8333/udp/239.253.43.46:5146
 潮安综合,http://115.29.208.41:34567/gd.php?id=2523
 普宁台,http://115.29.208.41:34567/gd.php?id=2450
 凤凰卫视资讯台,https://47.100.29.86:20009/jsm/dgp4k.m3u8?token=www.9kds.com
