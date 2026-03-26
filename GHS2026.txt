@@ -7,8 +7,8 @@
 汕头经济生活,https://gd.luzong.cc.cd/stjj
 汕头经济生活,http://120.238.5.44:1698/hls/6/index.m3u8
 汕头综合频道,http://120.238.5.44:1698/hls/5/index.m3u8
-汕头新闻综合,http://38.75.136.137:82/live1/gdsttv.m3u8?id=gdsttv1&usign=cIbbu2gGZUaNqaxw_Igz5Q
-汕头新闻综合,http://38.75.136.137:82/live1/jdtv2.m3u8?id=gdsttv1&usign=cIbbu2gGZUaNqaxw_Igz5Q
+汕头综合频道,http://38.75.136.137:82/live1/gdsttv.m3u8?id=gdsttv1&usign=cIbbu2gGZUaNqaxw_Igz5Q
+汕头综合频道,http://38.75.136.137:82/live1/jdtv2.m3u8?id=gdsttv1&usign=cIbbu2gGZUaNqaxw_Igz5Q
 汕头经济生活,http://38.75.136.137:82/live1/gdsttv.m3u8?id=gdsttv2&usign=cIbbu2gGZUaNqaxw_Igz5Q 
 汕头经济生活,http://38.75.136.137:82/live1/jdtv2.m3u8?id=gdsttv2&usign=cIbbu2gGZUaNqaxw_Igz5
 潮安综合,http://115.29.208.41:34567/gd.php?id=2523
