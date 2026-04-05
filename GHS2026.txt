@@ -2,7 +2,7 @@
 汕头1套,http://115.29.208.41:34567/gd.php?id=st1
 汕头2套,http://115.29.208.41:34567/gd.php?id=st2
 汕头1套,http://gdczdx.sohu.blog:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=1
-汕头2套,http://gdczdx.sohu.blog:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=2
+汕头1套,http://112.91.244.235:8088/hls/73/index.m3u8
 汕头综合频道,http://129.211.14.102:25000/gdst.php?id=st1&token=www.9kds.com
 汕头经济生活,http://129.211.14.102:25000/gdst.php?id=st2&token=www.9kds.com
 汕头综合频道,https://gd.luzong.cc.cd/stzh
@@ -13,6 +13,7 @@
 汕头综合频道,http://38.75.136.137:82/live1/jdtv2.m3u8?id=gdsttv1&usign=cIbbu2gGZUaNqaxw_Igz5Q
 汕头经济生活,http://38.75.136.137:82/live1/gdsttv.m3u8?id=gdsttv2&usign=cIbbu2gGZUaNqaxw_Igz5Q 
 汕头经济生活,http://38.75.136.137:82/live1/jdtv2.m3u8?id=gdsttv2&usign=cIbbu2gGZUaNqaxw_Igz5
+揭阳综合,http://112.91.244.235:8088/hls/72/index.m3u8
 潮安综合,http://115.29.208.41:34567/gd.php?id=2523
 普宁台,http://115.29.208.41:34567/gd.php?id=2450
 凤凰卫视资讯台,https://47.100.29.86:20009/jsm/dgp4k.m3u8?token=www.9kds.com
