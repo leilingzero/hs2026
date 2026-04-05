@@ -1,7 +1,8 @@
 直播频道,#genre#
 汕头1套,http://115.29.208.41:34567/gd.php?id=st1
 汕头2套,http://115.29.208.41:34567/gd.php?id=st2
-汕头2套,http://gdczdx.sohu.blog:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=1
+汕头1套,http://gdczdx.sohu.blog:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=1
+汕头2套,http://gdczdx.sohu.blog:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=2
 汕头综合频道,http://129.211.14.102:25000/gdst.php?id=st1&token=www.9kds.com
 汕头经济生活,http://129.211.14.102:25000/gdst.php?id=st2&token=www.9kds.com
 汕头综合频道,https://gd.luzong.cc.cd/stzh
