@@ -1,4 +1,6 @@
 直播频道,#genre#
+汕头综合,http://47.100.29.86:21345/gd.php?id=gd-st-1-1#http://47.100.29.86:21345/gd.php?id=gd-st-1-2#http://47.100.29.86:21345/gd.php?id=gd-st-1-3#http://47.100.29.86:21345/gd.php?id=gd-st-1-4
+汕头经济生活,http://47.100.29.86:21345/gd.php?id=gd-st-2-1#http://47.100.29.86:21345/gd.php?id=gd-st-2-2#http://47.100.29.86:21345/gd.php?id=gd-st-2-3
 汕头1套,http://115.29.208.41:34567/gd.php?id=st1
 汕头2套,http://115.29.208.41:34567/gd.php?id=st2
 汕头1套,http://gdczdx.sohu.blog:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=1
