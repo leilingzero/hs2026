@@ -24,7 +24,15 @@
 汕头综合一套,http://27.41.248.230:808/hls/81/index.m3u8
 汕头经济生活,http://27.41.248.230:808/hls/82/index.m3u8
 汕头文旅体育,http://27.41.248.230:808/hls/80/index.m3u8
-
+CHC动作电影,https://live.264788.xyz/channel/chcdongzuodianying?streamid=87c13b6e841ed5039d4c2ce8f266f9ef&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+CHC动作电影,https://live.264788.xyz/channel/chcdongzuodianying?streamid=93acb2d859f1483a3fe6f3a46516506f&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+CHC影迷电影,https://live.264788.xyz/channel/chcyingmidianying?streamid=87c13b6e841ed5039d4c2ce8f266f9ef&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+CHC影迷电影,https://live.264788.xyz/channel/chcyingmidianying?streamid=cba6f50f29e98905aa48ac42cd5864c8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+CHC家庭影院,https://live.264788.xyz/channel/chcjiatingyingyuan?streamid=87c13b6e841ed5039d4c2ce8f266f9ef&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+中国电影,http://iptv.4666888.xyz/iptv2A.php?id=61
+靖天电影,http://iptv.4666888.xyz/iptv2A.php?id=56
+MYTV Super,http://iptv.4666888.xyz/iptv2A.php?id=24
+爱奇艺,http://iptv.4666888.xyz/iptv2A.php?id=21
 CCTV-1,http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
 CCTV-2,http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub
 CCTV-3,http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub
