@@ -1,22 +1,5 @@
 
 直播,#genre#,DE=3
-CCTV1综合,http://115.171.216.23:4000/rtp/225.1.8.1:8008
-CCTV2财经,http://115.171.216.23:4000/rtp/225.1.8.2:8084
-CCTV3综艺,http://115.171.216.23:4000/rtp/225.1.8.88:8000
-CCTV4中文国际,http://115.171.216.23:4000/rtp/225.1.8.4:8092
-CCTV5体育,http://115.171.216.23:4000/rtp/225.1.8.89:8000
-CCTV5+体育赛事,http://115.171.216.23:4000/rtp/225.1.8.20:8004
-CCTV6电影,http://115.171.216.23:4000/rtp/225.1.8.84:8000
-CCTV7国防军事,http://115.171.216.23:4000/rtp/225.1.8.7:8104
-CCTV8电视剧,http://115.171.216.23:4000/rtp/225.1.8.85:8000
-CCTV9纪录,http://115.171.216.23:4000/rtp/225.1.8.9:8112
-CCTV10科教,http://115.171.216.23:4000/rtp/225.1.8.10:8116
-CCTV11戏曲,http://115.171.216.23:4000/rtp/225.1.8.73:8120
-CCTV12社会与法,http://115.171.216.23:4000/rtp/225.1.8.12:8124
-CCTV13新闻,http://115.171.216.23:4000/rtp/225.1.8.168:8130
-CCTV14少儿,http://115.171.216.23:4000/rtp/225.1.8.14:8132
-CCTV15音乐,http://115.171.216.23:4000/rtp/225.1.8.74:8136
-CCTV17农业农村,http://115.171.216.23:4000/rtp/225.1.8.17:8144
 CCTV1咪咕,http://go.bkpcp.top/mg/cctv1#http://j.s.bkpcp.top/jj/cctv1#http://t.061899.xyz/tl/tl.php?id=cctv1
 CCTV2咪咕,http://go.bkpcp.top/mg/cctv2#http://j.s.bkpcp.top/jj/cctv2#http://t.061899.xyz/tl/tl.php?id=cctv2
 CCTV3咪咕,http://go.bkpcp.top/mg/cctv3#http://j.s.bkpcp.top/jj/cctv3#http://t.061899.xyz/tl/tl.php?id=cctv3
@@ -24,23 +7,6 @@ CCTV4咪咕,http://go.bkpcp.top/mg/cctv4#http://t.061899.xyz/tl/tl.php?id=cctv4
 CCTV5咪咕,http://go.bkpcp.top/mg/cctv5
 CCTV6咪咕,http://go.bkpcp.top/mg/cctv6
 CCTV9咪咕,http://go.bkpcp.top/mg/cctv9
-CCTV1综合,http://123.57.22.102:2080/migu720p.php?id=608807420
-CCTV2财经,http://123.57.22.102:2080/migu720p.php?id=631780532
-CCTV3综艺,http://123.57.22.102:2080/migu720p.php?id=624878271
-CCTV4中文国际,http://123.57.22.102:2080/migu720p.php?id=631780421
-CCTV5体育,http://123.57.22.102:2080/migu720p.php?id=641886683
-CCTV5+体育赛事,http://123.57.22.102:2080/migu720p.php?id=641886773
-CCTV6电影,http://123.57.22.102:2080/migu720p.php?id=624878396
-CCTV7国防军事,http://123.57.22.102:2080/migu720p.php?id=673168121
-CCTV8电视剧,http://123.57.22.102:2080/migu720p.php?id=624878356
-CCTV9纪录,http://123.57.22.102:2080/migu720p.php?id=673168140
-CCTV10科教,http://123.57.22.102:2080/migu720p.php?id=624878405
-CCTV11戏曲,http://123.57.22.102:2080/migu720p.php?id=667987558
-CCTV12社会与法,http://123.57.22.102:2080/migu720p.php?id=673168185
-CCTV13新闻,http://123.57.22.102:2080/migu720p.php?id=608807423
-CCTV14少儿,http://123.57.22.102:2080/migu720p.php?id=624878440
-CCTV15音乐,http://123.57.22.102:2080/migu720p.php?id=673168223
-CCTV17农业农村,http://123.57.22.102:2080/migu720p.php?id=673168256
 
 CCTV1综合,http://117.72.203.216:3000/608807420
 CCTV2财经,http://117.72.203.216:3000/631780532
